@@ -1,5 +1,3 @@
-// caution delete dist folder before submitting the assignements
-
 // problem 1
 
 const filterEvenNumbers = (number: number[]): number[] => {
@@ -107,4 +105,3 @@ function getIntersection(arr1: number[], arr2: number[]): number[] {
 }
 
 const result = getIntersection([1, 2, 3, 4, 5], [3, 4, 5, 6, 7]);
-
